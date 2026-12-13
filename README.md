@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="card.svg" alt="fourgdata — PC hardware, x86 systems and BIOS modding" width="100%" />
+<img src="card-v2.svg" alt="fourgdata — PC hardware, x86 systems and BIOS modding" width="100%" />
 
 # Hey, I'm fourgdata 👋
 
