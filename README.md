@@ -49,9 +49,13 @@ I enjoy exploring how computers work, experimenting with hardware, and building 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=fourgdata&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="fourgdata GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fourgdata&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages" />
 
-<br/>
+</div>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=fourgdata&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph" />
+## 🟩 Contribution activity
+
+<div align="center">
+
+[**View my GitHub contribution graph →**](https://github.com/fourgdata)
 
 </div>
 
