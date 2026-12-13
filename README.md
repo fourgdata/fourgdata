@@ -55,7 +55,7 @@ I enjoy exploring how computers work, experimenting with hardware, and building 
 
 <div align="center">
 
-[**View my GitHub contribution graph →**](https://github.com/fourgdata)
+<img width="95%" src="https://gitshine.com/graph?username=fourgdata&theme=github-compact&hide_border=true" alt="fourgdata GitHub contribution activity graph" />
 
 </div>
 
